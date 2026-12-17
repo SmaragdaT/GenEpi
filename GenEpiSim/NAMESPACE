@@ -3,7 +3,11 @@
 export(Sel_DataGen)
 export(run_selection_simulation)
 importFrom(MASS,mvrnorm)
-importFrom(stats,rexp)
-importFrom(stats,rnorm)
-importFrom(utils,read.table)
-importFrom(utils,write.table)
+importFrom(stats,
+  rexp,
+  rnorm
+)
+importFrom(utils,
+  read.table,
+  write.table
+)

@@ -4,9 +4,29 @@
 \alias{SIRdataGen}
 \title{Stochastc SIR model (Osvaldo A.)}
 \usage{
-SIRdataGen(pop, nReps, nGens, repl, gen, r.g, r.f, TRbeta, RRgamma, SigG.g,
-  SigG.f, SigE.g, SigE.f, sires, dpsire, N, gr.size, ngroups, freqDep, reprnum,
-  SIRdata)
+SIRdataGen(
+  pop,
+  nReps,
+  nGens,
+  repl,
+  gen,
+  r.g,
+  r.f,
+  TRbeta,
+  RRgamma,
+  SigG.g,
+  SigG.f,
+  SigE.g,
+  SigE.f,
+  sires,
+  dpsire,
+  N,
+  gr.size,
+  ngroups,
+  freqDep,
+  reprnum,
+  SIRdata
+)
 }
 \arguments{
 \item{pop}{the population data}

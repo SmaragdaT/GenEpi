@@ -12,4 +12,4 @@ Imports:
     MASS,
     stats,
     utils
-RoxygenNote: 6.0.1.9000
+Config/roxygen2/version: 8.1.2

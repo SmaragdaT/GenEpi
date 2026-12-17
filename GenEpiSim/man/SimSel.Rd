@@ -4,9 +4,30 @@
 \alias{SimSel}
 \title{Function to calculate Response to selection for susceptibility and infectivity over generations  (Smaragda Tsairidou 7.9.16)}
 \usage{
-SimSel(pop, nReps, nGens, rr, kk, r.g, r.f, SigG.g, SigG.f, SigE.g, SigE.f, i.g,
-  i.f, km.g, km.f, sires, dpsire, N, gr.size, ngroups, Data_SimSel,
-  Results_SimSel)
+SimSel(
+  pop,
+  nReps,
+  nGens,
+  rr,
+  kk,
+  r.g,
+  r.f,
+  SigG.g,
+  SigG.f,
+  SigE.g,
+  SigE.f,
+  i.g,
+  i.f,
+  km.g,
+  km.f,
+  sires,
+  dpsire,
+  N,
+  gr.size,
+  ngroups,
+  Data_SimSel,
+  Results_SimSel
+)
 }
 \arguments{
 \item{pop}{population data}

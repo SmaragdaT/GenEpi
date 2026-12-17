@@ -2,12 +2,36 @@
 % Please edit documentation in R/Sel_DataGen.R
 \name{Sel_DataGen}
 \alias{Sel_DataGen}
-\title{Main function (developped by Smaragda Tsairidou 7.9.16)}
+\title{Main function}
 \usage{
-Sel_DataGen(nReps, nGens, r.g, r.f, TRbeta, RRgamma, SigG.g, SigG.f, SigE.g,
-  SigE.f, im.g, xm.g, ifem.g, xfem.g, im.f, xm.f, ifem.f, xfem.f, sires, dpsire,
-  N = sires * dpsire, gr.size = N/ngroups, ngroups = N/gr.size, freqDep,
-  reprnum, save.pop)
+Sel_DataGen(
+  nReps,
+  nGens,
+  r.g,
+  r.f,
+  TRbeta,
+  RRgamma,
+  SigG.g,
+  SigG.f,
+  SigE.g,
+  SigE.f,
+  im.g,
+  xm.g,
+  ifem.g,
+  xfem.g,
+  im.f,
+  xm.f,
+  ifem.f,
+  xfem.f,
+  sires,
+  dpsire,
+  N = sires * dpsire,
+  gr.size = N/ngroups,
+  ngroups = N/gr.size,
+  freqDep,
+  reprnum,
+  save.pop
+)
 }
 \arguments{
 \item{nReps}{number of replicates}
@@ -68,5 +92,5 @@ Generates data files: "Inf_Stat_" with population and epidemic descriptive stati
                               "Pop_#repl_#gen_Susc_Inf_" if save.pop=T saving all data for each population in each generation and replicate
 }
 \description{
-Calculates response to selection for susceptibility and infectivity and generates new population (function "SimSel" created by S. Tsairidou), and simulates epidemics based on an SIR model (function "SIRdataGen" created by O. Anacleto)
+Calculates response to selection for susceptibility and infectivity and generates new populations (function "SimSel" developed by Smaragda Tsairidou 7.9.16), and simulates epidemics based on an SIR model (function "SIRdataGen" developed by Osvaldo Anacleto)
 }
